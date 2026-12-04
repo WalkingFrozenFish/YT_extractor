@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.py[cod]
+lessons/*/source/*
+lessons/*/frames/*.jpg
+lessons/*/frames/*.png
+lessons/*/lesson.pdf
+lessons/*/lesson.html
