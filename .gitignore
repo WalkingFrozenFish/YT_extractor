@@ -1,8 +1,7 @@
 .venv/
+.cache/
+.potrohitel.json
 __pycache__/
 *.py[cod]
-lessons/*/source/*
-lessons/*/frames/*.jpg
-lessons/*/frames/*.png
-lessons/*/lesson.pdf
-lessons/*/lesson.html
+# Course links and generated lesson materials stay local and are not committed.
+data/
