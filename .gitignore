@@ -5,3 +5,5 @@ __pycache__/
 *.py[cod]
 # Course links and generated lesson materials stay local and are not committed.
 data/
+
+.DS_Store
